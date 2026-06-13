@@ -1,0 +1,7 @@
+{
+  "modelFileName": "pose_landmarker_lite.task",
+  "expectedBundleResourceName": "pose_landmarker_lite",
+  "expectedBundleResourceExtension": "task",
+  "modelVersion": "mediapipe-pose-landmarker-lite",
+  "sha256": ""
+}

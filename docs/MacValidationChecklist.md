@@ -1,0 +1,22 @@
+# Mac Validation Checklist
+
+- [ ] Install Xcode
+- [ ] Install XcodeGen
+- [ ] Install CocoaPods
+- [ ] Run `xcodegen generate`
+- [ ] Run `pod install`
+- [ ] Open `PostureCoach.xcworkspace`
+- [ ] Add `pose_landmarker_lite.task` to app resources
+- [ ] Run `./scripts/privacy_guard.sh`
+- [ ] Run `./scripts/cue_copy_guard.sh`
+- [ ] Run `xcodebuild build`
+- [ ] Run `xcodebuild test`
+- [ ] Install on physical iPhone
+- [ ] Grant camera permission
+- [ ] Verify missing-model error if model is absent
+- [ ] Verify airplane mode after installation
+- [ ] Smoke test every supported exercise/view
+- [ ] Check skeleton overlay alignment
+- [ ] Check thermal behavior and FPS debug counters
+- [ ] Check local deletion controls
+- [ ] Review privacy manifest and generated Pods
